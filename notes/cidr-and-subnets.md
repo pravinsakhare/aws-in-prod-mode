@@ -30,4 +30,4 @@ A `/24` split into `/26` blocks gives 4 subnets with 64 addresses each. Devices 
 
 ![A /24 network split into four /26 subnets](images/subnet-mask.png)
 
-*Illustration: Claude's interactive explainer on subnet masks.*
+**Practice tool:** [cidr.xyz](https://cidr.xyz/), a visual calculator to check CIDR ranges.
